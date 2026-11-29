@@ -1,11 +1,11 @@
 {
   "title": "전일 시장 요약",
-  "run_date": "2026-11-28",
-  "generated_at": "2026-11-28T17:36:10+09:00",
+  "run_date": "2026-11-29",
+  "generated_at": "2026-11-29T17:11:14+09:00",
   "summary": {
     "successful_items": 11,
     "missing_items": 0,
-    "latest_market_date": "2026-11-28",
+    "latest_market_date": "2026-11-29",
     "note": "각 항목은 자산별 최신 거래일 기준으로 표시됩니다."
   },
   "sections": [
@@ -51,14 +51,14 @@
           "section": "해외",
           "label": "다우 산업",
           "symbol": "DJI",
-          "value": 50182.94921875,
-          "formatted_value": "50,182.95",
-          "change_pct": 0.3284,
-          "formatted_change_pct": "0.33%",
+          "value": 50774.94140625,
+          "formatted_value": "50,774.94",
+          "change_pct": 1.1797,
+          "formatted_change_pct": "1.18%",
           "direction": "up",
           "change_indicator": "▲",
-          "as_of_date": "2026-11-25",
-          "as_of_date_display": "기준일 2026-11-25",
+          "as_of_date": "2026-11-27",
+          "as_of_date_display": "기준일 2026-11-27",
           "status": "ok",
           "css_class": "is-up"
         },
@@ -66,29 +66,29 @@
           "section": "해외",
           "label": "나스닥 종합",
           "symbol": "IXIC",
-          "value": 23585.80078125,
-          "formatted_value": "23,585.80",
-          "change_pct": -0.6225,
-          "formatted_change_pct": "0.62%",
-          "direction": "down",
-          "change_indicator": "▼",
-          "as_of_date": "2026-11-25",
-          "as_of_date_display": "기준일 2026-11-25",
+          "value": 24129.5,
+          "formatted_value": "24,129.50",
+          "change_pct": 2.3052,
+          "formatted_change_pct": "2.31%",
+          "direction": "up",
+          "change_indicator": "▲",
+          "as_of_date": "2026-11-27",
+          "as_of_date_display": "기준일 2026-11-27",
           "status": "ok",
-          "css_class": "is-down"
+          "css_class": "is-up"
         },
         {
           "section": "해외",
           "label": "상해 종합",
           "symbol": "SSEC",
-          "value": 3476.882080078125,
-          "formatted_value": "3,476.88",
-          "change_pct": 0.0119,
-          "formatted_change_pct": "0.01%",
+          "value": 3606.487060546875,
+          "formatted_value": "3,606.49",
+          "change_pct": 3.7276,
+          "formatted_change_pct": "3.73%",
           "direction": "up",
           "change_indicator": "▲",
-          "as_of_date": "2026-11-26",
-          "as_of_date_display": "기준일 2026-11-26",
+          "as_of_date": "2026-11-27",
+          "as_of_date_display": "기준일 2026-11-27",
           "status": "ok",
           "css_class": "is-up"
         },
@@ -122,8 +122,8 @@
           "formatted_change_pct": "0.72%",
           "direction": "down",
           "change_indicator": "▼",
-          "as_of_date": "2026-11-28",
-          "as_of_date_display": "기준일 2026-11-28",
+          "as_of_date": "2026-11-29",
+          "as_of_date_display": "기준일 2026-11-29",
           "status": "ok",
           "css_class": "is-down"
         },
@@ -137,8 +137,8 @@
           "formatted_change_pct": "0.15%",
           "direction": "down",
           "change_indicator": "▼",
-          "as_of_date": "2026-11-28",
-          "as_of_date_display": "기준일 2026-11-28",
+          "as_of_date": "2026-11-29",
+          "as_of_date_display": "기준일 2026-11-29",
           "status": "ok",
           "css_class": "is-down"
         }
@@ -151,46 +151,46 @@
           "section": "상품",
           "label": "금",
           "symbol": "GC=F",
-          "value": 3535.800048828125,
-          "formatted_value": "3,535.80",
-          "change_pct": -0.7328,
-          "formatted_change_pct": "0.73%",
-          "direction": "down",
-          "change_indicator": "▼",
-          "as_of_date": "2026-11-25",
-          "as_of_date_display": "기준일 2026-11-25",
+          "value": 3639.60009765625,
+          "formatted_value": "3,639.60",
+          "change_pct": 2.9357,
+          "formatted_change_pct": "2.94%",
+          "direction": "up",
+          "change_indicator": "▲",
+          "as_of_date": "2026-11-27",
+          "as_of_date_display": "기준일 2026-11-27",
           "status": "ok",
-          "css_class": "is-down"
+          "css_class": "is-up"
         },
         {
           "section": "상품",
           "label": "은",
           "symbol": "SI=F",
-          "value": 40.051998138427734,
-          "formatted_value": "40.05",
-          "change_pct": -1.737,
-          "formatted_change_pct": "1.74%",
-          "direction": "down",
-          "change_indicator": "▼",
-          "as_of_date": "2026-11-25",
-          "as_of_date_display": "기준일 2026-11-25",
+          "value": 43.16699981689453,
+          "formatted_value": "43.17",
+          "change_pct": 7.7774,
+          "formatted_change_pct": "7.78%",
+          "direction": "up",
+          "change_indicator": "▲",
+          "as_of_date": "2026-11-27",
+          "as_of_date_display": "기준일 2026-11-27",
           "status": "ok",
-          "css_class": "is-down"
+          "css_class": "is-up"
         },
         {
           "section": "상품",
           "label": "WTI",
           "symbol": "CL=F",
-          "value": 83.68000030517578,
-          "formatted_value": "83.68",
-          "change_pct": 1.9866,
-          "formatted_change_pct": "1.99%",
-          "direction": "up",
-          "change_indicator": "▲",
-          "as_of_date": "2026-11-25",
-          "as_of_date_display": "기준일 2026-11-25",
+          "value": 83.08000183105469,
+          "formatted_value": "83.08",
+          "change_pct": -0.717,
+          "formatted_change_pct": "0.72%",
+          "direction": "down",
+          "change_indicator": "▼",
+          "as_of_date": "2026-11-27",
+          "as_of_date_display": "기준일 2026-11-27",
           "status": "ok",
-          "css_class": "is-up"
+          "css_class": "is-down"
         }
       ]
     }
@@ -220,30 +220,30 @@
       "section": "해외",
       "label": "다우 산업",
       "symbol": "DJI",
-      "value": 50182.94921875,
-      "change_pct": 0.3284,
+      "value": 50774.94140625,
+      "change_pct": 1.1797,
       "direction": "up",
-      "as_of_date": "2026-11-25",
+      "as_of_date": "2026-11-27",
       "status": "ok"
     },
     {
       "section": "해외",
       "label": "나스닥 종합",
       "symbol": "IXIC",
-      "value": 23585.80078125,
-      "change_pct": -0.6225,
-      "direction": "down",
-      "as_of_date": "2026-11-25",
+      "value": 24129.5,
+      "change_pct": 2.3052,
+      "direction": "up",
+      "as_of_date": "2026-11-27",
       "status": "ok"
     },
     {
       "section": "해외",
       "label": "상해 종합",
       "symbol": "SSEC",
-      "value": 3476.882080078125,
-      "change_pct": 0.0119,
+      "value": 3606.487060546875,
+      "change_pct": 3.7276,
       "direction": "up",
-      "as_of_date": "2026-11-26",
+      "as_of_date": "2026-11-27",
       "status": "ok"
     },
     {
@@ -263,7 +263,7 @@
       "value": 1333.9000244140625,
       "change_pct": -0.7168,
       "direction": "down",
-      "as_of_date": "2026-11-28",
+      "as_of_date": "2026-11-29",
       "status": "ok"
     },
     {
@@ -273,37 +273,37 @@
       "value": 6.654099941253662,
       "change_pct": -0.1486,
       "direction": "down",
-      "as_of_date": "2026-11-28",
+      "as_of_date": "2026-11-29",
       "status": "ok"
     },
     {
       "section": "상품",
       "label": "금",
       "symbol": "GC=F",
-      "value": 3535.800048828125,
-      "change_pct": -0.7328,
-      "direction": "down",
-      "as_of_date": "2026-11-25",
+      "value": 3639.60009765625,
+      "change_pct": 2.9357,
+      "direction": "up",
+      "as_of_date": "2026-11-27",
       "status": "ok"
     },
     {
       "section": "상품",
       "label": "은",
       "symbol": "SI=F",
-      "value": 40.051998138427734,
-      "change_pct": -1.737,
-      "direction": "down",
-      "as_of_date": "2026-11-25",
+      "value": 43.16699981689453,
+      "change_pct": 7.7774,
+      "direction": "up",
+      "as_of_date": "2026-11-27",
       "status": "ok"
     },
     {
       "section": "상품",
       "label": "WTI",
       "symbol": "CL=F",
-      "value": 83.68000030517578,
-      "change_pct": 1.9866,
-      "direction": "up",
-      "as_of_date": "2026-11-25",
+      "value": 83.08000183105469,
+      "change_pct": -0.717,
+      "direction": "down",
+      "as_of_date": "2026-11-27",
       "status": "ok"
     }
   ],
@@ -325,23 +325,23 @@
     {
       "symbol": "DJI",
       "status": "ok",
-      "value": 50182.94921875,
-      "change_pct": 0.3284,
-      "as_of_date": "2026-11-25"
+      "value": 50774.94140625,
+      "change_pct": 1.1797,
+      "as_of_date": "2026-11-27"
     },
     {
       "symbol": "IXIC",
       "status": "ok",
-      "value": 23585.80078125,
-      "change_pct": -0.6225,
-      "as_of_date": "2026-11-25"
+      "value": 24129.5,
+      "change_pct": 2.3052,
+      "as_of_date": "2026-11-27"
     },
     {
       "symbol": "SSEC",
       "status": "ok",
-      "value": 3476.88208008,
-      "change_pct": 0.0119,
-      "as_of_date": "2026-11-26"
+      "value": 3606.48706055,
+      "change_pct": 3.7276,
+      "as_of_date": "2026-11-27"
     },
     {
       "symbol": "N225",
@@ -355,38 +355,43 @@
       "status": "ok",
       "value": 1333.90002441,
       "change_pct": -0.7168,
-      "as_of_date": "2026-11-28"
+      "as_of_date": "2026-11-29"
     },
     {
       "symbol": "USD/CNY",
       "status": "ok",
       "value": 6.65409994,
       "change_pct": -0.1486,
-      "as_of_date": "2026-11-28"
+      "as_of_date": "2026-11-29"
     },
     {
       "symbol": "GC=F",
       "status": "ok",
-      "value": 3535.80004883,
-      "change_pct": -0.7328,
-      "as_of_date": "2026-11-25"
+      "value": 3639.60009766,
+      "change_pct": 2.9357,
+      "as_of_date": "2026-11-27"
     },
     {
       "symbol": "SI=F",
       "status": "ok",
-      "value": 40.05199814,
-      "change_pct": -1.737,
-      "as_of_date": "2026-11-25"
+      "value": 43.16699982,
+      "change_pct": 7.7774,
+      "as_of_date": "2026-11-27"
     },
     {
       "symbol": "CL=F",
       "status": "ok",
-      "value": 83.68000031,
-      "change_pct": 1.9866,
-      "as_of_date": "2026-11-25"
+      "value": 83.08000183,
+      "change_pct": -0.717,
+      "as_of_date": "2026-11-27"
     }
   ],
   "archive_entries": [
+    {
+      "run_date": "2026-11-29",
+      "latest_market_date": "2026-11-29",
+      "href": "archive/2026-11-29/index.html"
+    },
     {
       "run_date": "2026-11-28",
       "latest_market_date": "2026-11-28",
