@@ -1,11 +1,11 @@
 {
   "title": "전일 시장 요약",
-  "run_date": "2026-11-29",
-  "generated_at": "2026-11-29T17:11:14+09:00",
+  "run_date": "2026-11-30",
+  "generated_at": "2026-11-30T18:18:01+09:00",
   "summary": {
     "successful_items": 11,
     "missing_items": 0,
-    "latest_market_date": "2026-11-29",
+    "latest_market_date": "2026-11-27",
     "note": "각 항목은 자산별 최신 거래일 기준으로 표시됩니다."
   },
   "sections": [
@@ -116,31 +116,31 @@
           "section": "환율",
           "label": "원/달러",
           "symbol": "USD/KRW",
-          "value": 1333.9000244140625,
-          "formatted_value": "1,333.90",
-          "change_pct": -0.7168,
-          "formatted_change_pct": "0.72%",
-          "direction": "down",
-          "change_indicator": "▼",
-          "as_of_date": "2026-11-29",
-          "as_of_date_display": "기준일 2026-11-29",
+          "value": 1343.530029296875,
+          "formatted_value": "1,343.53",
+          "change_pct": 0.0417,
+          "formatted_change_pct": "0.04%",
+          "direction": "up",
+          "change_indicator": "▲",
+          "as_of_date": "2026-11-27",
+          "as_of_date_display": "기준일 2026-11-27",
           "status": "ok",
-          "css_class": "is-down"
+          "css_class": "is-up"
         },
         {
           "section": "환율",
           "label": "위안/달러",
           "symbol": "USD/CNY",
-          "value": 6.654099941253662,
-          "formatted_value": "6.654",
-          "change_pct": -0.1486,
-          "formatted_change_pct": "0.15%",
-          "direction": "down",
-          "change_indicator": "▼",
-          "as_of_date": "2026-11-29",
-          "as_of_date_display": "기준일 2026-11-29",
+          "value": 6.664000034332275,
+          "formatted_value": "6.664",
+          "change_pct": 0.0,
+          "formatted_change_pct": "0.00%",
+          "direction": "flat",
+          "change_indicator": "■",
+          "as_of_date": "2026-11-27",
+          "as_of_date_display": "기준일 2026-11-27",
           "status": "ok",
-          "css_class": "is-down"
+          "css_class": "is-flat"
         }
       ]
     },
@@ -260,20 +260,20 @@
       "section": "환율",
       "label": "원/달러",
       "symbol": "USD/KRW",
-      "value": 1333.9000244140625,
-      "change_pct": -0.7168,
-      "direction": "down",
-      "as_of_date": "2026-11-29",
+      "value": 1343.530029296875,
+      "change_pct": 0.0417,
+      "direction": "up",
+      "as_of_date": "2026-11-27",
       "status": "ok"
     },
     {
       "section": "환율",
       "label": "위안/달러",
       "symbol": "USD/CNY",
-      "value": 6.654099941253662,
-      "change_pct": -0.1486,
-      "direction": "down",
-      "as_of_date": "2026-11-29",
+      "value": 6.664000034332275,
+      "change_pct": 0.0,
+      "direction": "flat",
+      "as_of_date": "2026-11-27",
       "status": "ok"
     },
     {
@@ -353,16 +353,16 @@
     {
       "symbol": "USD/KRW",
       "status": "ok",
-      "value": 1333.90002441,
-      "change_pct": -0.7168,
-      "as_of_date": "2026-11-29"
+      "value": 1343.5300293,
+      "change_pct": 0.0417,
+      "as_of_date": "2026-11-27"
     },
     {
       "symbol": "USD/CNY",
       "status": "ok",
-      "value": 6.65409994,
-      "change_pct": -0.1486,
-      "as_of_date": "2026-11-29"
+      "value": 6.66400003,
+      "change_pct": 0.0,
+      "as_of_date": "2026-11-27"
     },
     {
       "symbol": "GC=F",
