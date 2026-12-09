@@ -1,0 +1,389 @@
+{
+  "title": "전일 시장 요약",
+  "run_date": "2026-12-09",
+  "generated_at": "2026-12-09T21:12:22+09:00",
+  "summary": {
+    "successful_items": 11,
+    "missing_items": 0,
+    "latest_market_date": "2026-12-08",
+    "note": "각 항목은 자산별 최신 거래일 기준으로 표시됩니다."
+  },
+  "sections": [
+    {
+      "name": "국내",
+      "items": [
+        {
+          "section": "국내",
+          "label": "코스피",
+          "symbol": "KS11",
+          "value": 5328.41,
+          "formatted_value": "5,328.41",
+          "change_pct": 1.9998,
+          "formatted_change_pct": "2.00%",
+          "direction": "up",
+          "change_indicator": "▲",
+          "as_of_date": "2026-12-08",
+          "as_of_date_display": "기준일 2026-12-08",
+          "status": "ok",
+          "css_class": "is-up"
+        },
+        {
+          "section": "국내",
+          "label": "코스닥",
+          "symbol": "KQ11",
+          "value": 729.53,
+          "formatted_value": "729.53",
+          "change_pct": 3.1473,
+          "formatted_change_pct": "3.15%",
+          "direction": "up",
+          "change_indicator": "▲",
+          "as_of_date": "2026-12-08",
+          "as_of_date_display": "기준일 2026-12-08",
+          "status": "ok",
+          "css_class": "is-up"
+        }
+      ]
+    },
+    {
+      "name": "해외",
+      "items": [
+        {
+          "section": "해외",
+          "label": "다우 산업",
+          "symbol": "DJI",
+          "value": 50420.609375,
+          "formatted_value": "50,420.61",
+          "change_pct": -0.6702,
+          "formatted_change_pct": "0.67%",
+          "direction": "down",
+          "change_indicator": "▼",
+          "as_of_date": "2026-12-07",
+          "as_of_date_display": "기준일 2026-12-07",
+          "status": "ok",
+          "css_class": "is-down"
+        },
+        {
+          "section": "해외",
+          "label": "나스닥 종합",
+          "symbol": "IXIC",
+          "value": 23826.0390625,
+          "formatted_value": "23,826.04",
+          "change_pct": -1.4915,
+          "formatted_change_pct": "1.49%",
+          "direction": "down",
+          "change_indicator": "▼",
+          "as_of_date": "2026-12-07",
+          "as_of_date_display": "기준일 2026-12-07",
+          "status": "ok",
+          "css_class": "is-down"
+        },
+        {
+          "section": "해외",
+          "label": "상해 종합",
+          "symbol": "SSEC",
+          "value": 3600.62109375,
+          "formatted_value": "3,600.62",
+          "change_pct": -0.4993,
+          "formatted_change_pct": "0.50%",
+          "direction": "down",
+          "change_indicator": "▼",
+          "as_of_date": "2026-12-07",
+          "as_of_date_display": "기준일 2026-12-07",
+          "status": "ok",
+          "css_class": "is-down"
+        },
+        {
+          "section": "해외",
+          "label": "니케이225",
+          "symbol": "N225",
+          "value": 60012.328125,
+          "formatted_value": "60,012.33",
+          "change_pct": 0.6524,
+          "formatted_change_pct": "0.65%",
+          "direction": "up",
+          "change_indicator": "▲",
+          "as_of_date": "2026-12-08",
+          "as_of_date_display": "기준일 2026-12-08",
+          "status": "ok",
+          "css_class": "is-up"
+        }
+      ]
+    },
+    {
+      "name": "환율",
+      "items": [
+        {
+          "section": "환율",
+          "label": "원/달러",
+          "symbol": "USD/KRW",
+          "value": 1311.7099609375,
+          "formatted_value": "1,311.71",
+          "change_pct": -0.3192,
+          "formatted_change_pct": "0.32%",
+          "direction": "down",
+          "change_indicator": "▼",
+          "as_of_date": "2026-12-08",
+          "as_of_date_display": "기준일 2026-12-08",
+          "status": "ok",
+          "css_class": "is-down"
+        },
+        {
+          "section": "환율",
+          "label": "위안/달러",
+          "symbol": "USD/CNY",
+          "value": 6.666100025177002,
+          "formatted_value": "6.666",
+          "change_pct": -0.06,
+          "formatted_change_pct": "0.06%",
+          "direction": "down",
+          "change_indicator": "▼",
+          "as_of_date": "2026-12-08",
+          "as_of_date_display": "기준일 2026-12-08",
+          "status": "ok",
+          "css_class": "is-down"
+        }
+      ]
+    },
+    {
+      "name": "상품",
+      "items": [
+        {
+          "section": "상품",
+          "label": "금",
+          "symbol": "GC=F",
+          "value": 3784.800048828125,
+          "formatted_value": "3,784.80",
+          "change_pct": 0.0396,
+          "formatted_change_pct": "0.04%",
+          "direction": "up",
+          "change_indicator": "▲",
+          "as_of_date": "2026-12-07",
+          "as_of_date_display": "기준일 2026-12-07",
+          "status": "ok",
+          "css_class": "is-up"
+        },
+        {
+          "section": "상품",
+          "label": "은",
+          "symbol": "SI=F",
+          "value": 44.63399887084961,
+          "formatted_value": "44.63",
+          "change_pct": -2.2963,
+          "formatted_change_pct": "2.30%",
+          "direction": "down",
+          "change_indicator": "▼",
+          "as_of_date": "2026-12-07",
+          "as_of_date_display": "기준일 2026-12-07",
+          "status": "ok",
+          "css_class": "is-down"
+        },
+        {
+          "section": "상품",
+          "label": "WTI",
+          "symbol": "CL=F",
+          "value": 81.58999633789062,
+          "formatted_value": "81.59",
+          "change_pct": -1.8761,
+          "formatted_change_pct": "1.88%",
+          "direction": "down",
+          "change_indicator": "▼",
+          "as_of_date": "2026-12-07",
+          "as_of_date_display": "기준일 2026-12-07",
+          "status": "ok",
+          "css_class": "is-down"
+        }
+      ]
+    }
+  ],
+  "items": [
+    {
+      "section": "국내",
+      "label": "코스피",
+      "symbol": "KS11",
+      "value": 5328.41,
+      "change_pct": 1.9998,
+      "direction": "up",
+      "as_of_date": "2026-12-08",
+      "status": "ok"
+    },
+    {
+      "section": "국내",
+      "label": "코스닥",
+      "symbol": "KQ11",
+      "value": 729.53,
+      "change_pct": 3.1473,
+      "direction": "up",
+      "as_of_date": "2026-12-08",
+      "status": "ok"
+    },
+    {
+      "section": "해외",
+      "label": "다우 산업",
+      "symbol": "DJI",
+      "value": 50420.609375,
+      "change_pct": -0.6702,
+      "direction": "down",
+      "as_of_date": "2026-12-07",
+      "status": "ok"
+    },
+    {
+      "section": "해외",
+      "label": "나스닥 종합",
+      "symbol": "IXIC",
+      "value": 23826.0390625,
+      "change_pct": -1.4915,
+      "direction": "down",
+      "as_of_date": "2026-12-07",
+      "status": "ok"
+    },
+    {
+      "section": "해외",
+      "label": "상해 종합",
+      "symbol": "SSEC",
+      "value": 3600.62109375,
+      "change_pct": -0.4993,
+      "direction": "down",
+      "as_of_date": "2026-12-07",
+      "status": "ok"
+    },
+    {
+      "section": "해외",
+      "label": "니케이225",
+      "symbol": "N225",
+      "value": 60012.328125,
+      "change_pct": 0.6524,
+      "direction": "up",
+      "as_of_date": "2026-12-08",
+      "status": "ok"
+    },
+    {
+      "section": "환율",
+      "label": "원/달러",
+      "symbol": "USD/KRW",
+      "value": 1311.7099609375,
+      "change_pct": -0.3192,
+      "direction": "down",
+      "as_of_date": "2026-12-08",
+      "status": "ok"
+    },
+    {
+      "section": "환율",
+      "label": "위안/달러",
+      "symbol": "USD/CNY",
+      "value": 6.666100025177002,
+      "change_pct": -0.06,
+      "direction": "down",
+      "as_of_date": "2026-12-08",
+      "status": "ok"
+    },
+    {
+      "section": "상품",
+      "label": "금",
+      "symbol": "GC=F",
+      "value": 3784.800048828125,
+      "change_pct": 0.0396,
+      "direction": "up",
+      "as_of_date": "2026-12-07",
+      "status": "ok"
+    },
+    {
+      "section": "상품",
+      "label": "은",
+      "symbol": "SI=F",
+      "value": 44.63399887084961,
+      "change_pct": -2.2963,
+      "direction": "down",
+      "as_of_date": "2026-12-07",
+      "status": "ok"
+    },
+    {
+      "section": "상품",
+      "label": "WTI",
+      "symbol": "CL=F",
+      "value": 81.58999633789062,
+      "change_pct": -1.8761,
+      "direction": "down",
+      "as_of_date": "2026-12-07",
+      "status": "ok"
+    }
+  ],
+  "signature": [
+    {
+      "symbol": "KS11",
+      "status": "ok",
+      "value": 5328.41,
+      "change_pct": 1.9998,
+      "as_of_date": "2026-12-08"
+    },
+    {
+      "symbol": "KQ11",
+      "status": "ok",
+      "value": 729.53,
+      "change_pct": 3.1473,
+      "as_of_date": "2026-12-08"
+    },
+    {
+      "symbol": "DJI",
+      "status": "ok",
+      "value": 50420.609375,
+      "change_pct": -0.6702,
+      "as_of_date": "2026-12-07"
+    },
+    {
+      "symbol": "IXIC",
+      "status": "ok",
+      "value": 23826.0390625,
+      "change_pct": -1.4915,
+      "as_of_date": "2026-12-07"
+    },
+    {
+      "symbol": "SSEC",
+      "status": "ok",
+      "value": 3600.62109375,
+      "change_pct": -0.4993,
+      "as_of_date": "2026-12-07"
+    },
+    {
+      "symbol": "N225",
+      "status": "ok",
+      "value": 60012.328125,
+      "change_pct": 0.6524,
+      "as_of_date": "2026-12-08"
+    },
+    {
+      "symbol": "USD/KRW",
+      "status": "ok",
+      "value": 1311.70996094,
+      "change_pct": -0.3192,
+      "as_of_date": "2026-12-08"
+    },
+    {
+      "symbol": "USD/CNY",
+      "status": "ok",
+      "value": 6.66610003,
+      "change_pct": -0.06,
+      "as_of_date": "2026-12-08"
+    },
+    {
+      "symbol": "GC=F",
+      "status": "ok",
+      "value": 3784.80004883,
+      "change_pct": 0.0396,
+      "as_of_date": "2026-12-07"
+    },
+    {
+      "symbol": "SI=F",
+      "status": "ok",
+      "value": 44.63399887,
+      "change_pct": -2.2963,
+      "as_of_date": "2026-12-07"
+    },
+    {
+      "symbol": "CL=F",
+      "status": "ok",
+      "value": 81.58999634,
+      "change_pct": -1.8761,
+      "as_of_date": "2026-12-07"
+    }
+  ]
+}
