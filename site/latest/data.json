@@ -1,11 +1,11 @@
 {
   "title": "전일 시장 요약",
   "run_date": "2026-12-13",
-  "generated_at": "2026-12-13T00:14:03+09:00",
+  "generated_at": "2026-12-13T23:00:42+09:00",
   "summary": {
     "successful_items": 11,
     "missing_items": 0,
-    "latest_market_date": "2026-12-12",
+    "latest_market_date": "2026-12-13",
     "note": "각 항목은 자산별 최신 거래일 기준으로 표시됩니다."
   },
   "sections": [
@@ -122,8 +122,8 @@
           "formatted_change_pct": "0.17%",
           "direction": "down",
           "change_indicator": "▼",
-          "as_of_date": "2026-12-12",
-          "as_of_date_display": "기준일 2026-12-12",
+          "as_of_date": "2026-12-13",
+          "as_of_date_display": "기준일 2026-12-13",
           "status": "ok",
           "css_class": "is-down"
         },
@@ -137,8 +137,8 @@
           "formatted_change_pct": "0.03%",
           "direction": "down",
           "change_indicator": "▼",
-          "as_of_date": "2026-12-12",
-          "as_of_date_display": "기준일 2026-12-12",
+          "as_of_date": "2026-12-13",
+          "as_of_date_display": "기준일 2026-12-13",
           "status": "ok",
           "css_class": "is-down"
         }
@@ -263,7 +263,7 @@
       "value": 1323.699951171875,
       "change_pct": -0.1667,
       "direction": "down",
-      "as_of_date": "2026-12-12",
+      "as_of_date": "2026-12-13",
       "status": "ok"
     },
     {
@@ -273,7 +273,7 @@
       "value": 6.676199913024902,
       "change_pct": -0.0285,
       "direction": "down",
-      "as_of_date": "2026-12-12",
+      "as_of_date": "2026-12-13",
       "status": "ok"
     },
     {
@@ -355,14 +355,14 @@
       "status": "ok",
       "value": 1323.69995117,
       "change_pct": -0.1667,
-      "as_of_date": "2026-12-12"
+      "as_of_date": "2026-12-13"
     },
     {
       "symbol": "USD/CNY",
       "status": "ok",
       "value": 6.67619991,
       "change_pct": -0.0285,
-      "as_of_date": "2026-12-12"
+      "as_of_date": "2026-12-13"
     },
     {
       "symbol": "GC=F",
