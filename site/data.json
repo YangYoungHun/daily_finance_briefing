@@ -1,11 +1,11 @@
 {
   "title": "전일 시장 요약",
-  "run_date": "2026-12-21",
-  "generated_at": "2026-12-21T15:41:23+09:00",
+  "run_date": "2026-12-22",
+  "generated_at": "2026-12-22T16:13:06+09:00",
   "summary": {
     "successful_items": 11,
     "missing_items": 0,
-    "latest_market_date": "2026-12-18",
+    "latest_market_date": "2026-12-21",
     "note": "각 항목은 자산별 최신 거래일 기준으로 표시됩니다."
   },
   "sections": [
@@ -16,29 +16,29 @@
           "section": "국내",
           "label": "코스피",
           "symbol": "KS11",
-          "value": 5150.48,
-          "formatted_value": "5,150.48",
-          "change_pct": -0.0617,
-          "formatted_change_pct": "0.06%",
-          "direction": "down",
-          "change_indicator": "▼",
-          "as_of_date": "2026-12-18",
-          "as_of_date_display": "기준일 2026-12-18",
+          "value": 5290.34,
+          "formatted_value": "5,290.34",
+          "change_pct": 2.7155,
+          "formatted_change_pct": "2.72%",
+          "direction": "up",
+          "change_indicator": "▲",
+          "as_of_date": "2026-12-21",
+          "as_of_date_display": "기준일 2026-12-21",
           "status": "ok",
-          "css_class": "is-down"
+          "css_class": "is-up"
         },
         {
           "section": "국내",
           "label": "코스닥",
           "symbol": "KQ11",
-          "value": 746.92,
-          "formatted_value": "746.92",
-          "change_pct": 0.4654,
-          "formatted_change_pct": "0.47%",
+          "value": 759.19,
+          "formatted_value": "759.19",
+          "change_pct": 1.6427,
+          "formatted_change_pct": "1.64%",
           "direction": "up",
           "change_indicator": "▲",
-          "as_of_date": "2026-12-18",
-          "as_of_date_display": "기준일 2026-12-18",
+          "as_of_date": "2026-12-21",
+          "as_of_date_display": "기준일 2026-12-21",
           "status": "ok",
           "css_class": "is-up"
         }
@@ -96,14 +96,14 @@
           "section": "해외",
           "label": "니케이225",
           "symbol": "N225",
-          "value": 60482.3515625,
-          "formatted_value": "60,482.35",
-          "change_pct": 1.1987,
-          "formatted_change_pct": "1.20%",
+          "value": 61438.76171875,
+          "formatted_value": "61,438.76",
+          "change_pct": 1.5813,
+          "formatted_change_pct": "1.58%",
           "direction": "up",
           "change_indicator": "▲",
-          "as_of_date": "2026-12-18",
-          "as_of_date_display": "기준일 2026-12-18",
+          "as_of_date": "2026-12-21",
+          "as_of_date_display": "기준일 2026-12-21",
           "status": "ok",
           "css_class": "is-up"
         }
@@ -116,16 +116,16 @@
           "section": "환율",
           "label": "원/달러",
           "symbol": "USD/KRW",
-          "value": 1338.800048828125,
-          "formatted_value": "1,338.80",
-          "change_pct": -1.0641,
-          "formatted_change_pct": "1.06%",
-          "direction": "down",
-          "change_indicator": "▼",
-          "as_of_date": "2026-12-18",
-          "as_of_date_display": "기준일 2026-12-18",
+          "value": 1342.4000244140625,
+          "formatted_value": "1,342.40",
+          "change_pct": 0.2689,
+          "formatted_change_pct": "0.27%",
+          "direction": "up",
+          "change_indicator": "▲",
+          "as_of_date": "2026-12-21",
+          "as_of_date_display": "기준일 2026-12-21",
           "status": "ok",
-          "css_class": "is-down"
+          "css_class": "is-up"
         },
         {
           "section": "환율",
@@ -133,14 +133,14 @@
           "symbol": "USD/CNY",
           "value": 6.7052001953125,
           "formatted_value": "6.705",
-          "change_pct": -0.0864,
-          "formatted_change_pct": "0.09%",
-          "direction": "down",
-          "change_indicator": "▼",
-          "as_of_date": "2026-12-18",
-          "as_of_date_display": "기준일 2026-12-18",
+          "change_pct": 0.0,
+          "formatted_change_pct": "0.00%",
+          "direction": "flat",
+          "change_indicator": "■",
+          "as_of_date": "2026-12-21",
+          "as_of_date_display": "기준일 2026-12-21",
           "status": "ok",
-          "css_class": "is-down"
+          "css_class": "is-flat"
         }
       ]
     },
@@ -200,20 +200,20 @@
       "section": "국내",
       "label": "코스피",
       "symbol": "KS11",
-      "value": 5150.48,
-      "change_pct": -0.0617,
-      "direction": "down",
-      "as_of_date": "2026-12-18",
+      "value": 5290.34,
+      "change_pct": 2.7155,
+      "direction": "up",
+      "as_of_date": "2026-12-21",
       "status": "ok"
     },
     {
       "section": "국내",
       "label": "코스닥",
       "symbol": "KQ11",
-      "value": 746.92,
-      "change_pct": 0.4654,
+      "value": 759.19,
+      "change_pct": 1.6427,
       "direction": "up",
-      "as_of_date": "2026-12-18",
+      "as_of_date": "2026-12-21",
       "status": "ok"
     },
     {
@@ -250,20 +250,20 @@
       "section": "해외",
       "label": "니케이225",
       "symbol": "N225",
-      "value": 60482.3515625,
-      "change_pct": 1.1987,
+      "value": 61438.76171875,
+      "change_pct": 1.5813,
       "direction": "up",
-      "as_of_date": "2026-12-18",
+      "as_of_date": "2026-12-21",
       "status": "ok"
     },
     {
       "section": "환율",
       "label": "원/달러",
       "symbol": "USD/KRW",
-      "value": 1338.800048828125,
-      "change_pct": -1.0641,
-      "direction": "down",
-      "as_of_date": "2026-12-18",
+      "value": 1342.4000244140625,
+      "change_pct": 0.2689,
+      "direction": "up",
+      "as_of_date": "2026-12-21",
       "status": "ok"
     },
     {
@@ -271,9 +271,9 @@
       "label": "위안/달러",
       "symbol": "USD/CNY",
       "value": 6.7052001953125,
-      "change_pct": -0.0864,
-      "direction": "down",
-      "as_of_date": "2026-12-18",
+      "change_pct": 0.0,
+      "direction": "flat",
+      "as_of_date": "2026-12-21",
       "status": "ok"
     },
     {
@@ -311,16 +311,16 @@
     {
       "symbol": "KS11",
       "status": "ok",
-      "value": 5150.48,
-      "change_pct": -0.0617,
-      "as_of_date": "2026-12-18"
+      "value": 5290.34,
+      "change_pct": 2.7155,
+      "as_of_date": "2026-12-21"
     },
     {
       "symbol": "KQ11",
       "status": "ok",
-      "value": 746.92,
-      "change_pct": 0.4654,
-      "as_of_date": "2026-12-18"
+      "value": 759.19,
+      "change_pct": 1.6427,
+      "as_of_date": "2026-12-21"
     },
     {
       "symbol": "DJI",
@@ -346,23 +346,23 @@
     {
       "symbol": "N225",
       "status": "ok",
-      "value": 60482.3515625,
-      "change_pct": 1.1987,
-      "as_of_date": "2026-12-18"
+      "value": 61438.76171875,
+      "change_pct": 1.5813,
+      "as_of_date": "2026-12-21"
     },
     {
       "symbol": "USD/KRW",
       "status": "ok",
-      "value": 1338.80004883,
-      "change_pct": -1.0641,
-      "as_of_date": "2026-12-18"
+      "value": 1342.40002441,
+      "change_pct": 0.2689,
+      "as_of_date": "2026-12-21"
     },
     {
       "symbol": "USD/CNY",
       "status": "ok",
       "value": 6.7052002,
-      "change_pct": -0.0864,
-      "as_of_date": "2026-12-18"
+      "change_pct": 0.0,
+      "as_of_date": "2026-12-21"
     },
     {
       "symbol": "GC=F",
@@ -387,6 +387,11 @@
     }
   ],
   "archive_entries": [
+    {
+      "run_date": "2026-12-22",
+      "latest_market_date": "2026-12-21",
+      "href": "archive/2026-12-22/index.html"
+    },
     {
       "run_date": "2026-12-21",
       "latest_market_date": "2026-12-18",
